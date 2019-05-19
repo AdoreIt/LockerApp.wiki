@@ -7,3 +7,7 @@ Welcome to the cv_masters_lockers wiki!
 Basic commit `git commit -m "#N : Commit message"` N - issue number
 
 
+
+**Branches naming** 
+
+`#N issues name` N - issue number
