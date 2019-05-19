@@ -10,5 +10,5 @@ Basic commit `git commit -m "#N : Commit message"` N - issue number
 
 **Branches naming** 
 
-`#N-issues-name` N - issue number
-Example: `#4-Initialize-"services"-directory`
+`iN-issues-name` N - issue number
+Example: `i4-Initialize-"services"-directory`
