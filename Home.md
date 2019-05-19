@@ -4,7 +4,7 @@ Welcome to the cv_masters_lockers wiki!
 
 **Commit message** 
 
-Basic commit `git commit -m "#N : Commit message"` N - issue number
+Basic commit `git commit -m "i#N : Commit message"` N - issue number
 
 
 
